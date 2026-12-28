@@ -5,34 +5,59 @@ on:
   schedule:
     - cron: '17 3 * * *'
 
-# Only this repository, and only the separate output branch is modified.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: contribution-arcade
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate classic contribution snake
+        # Platane/snk svg-only v3; pinned to the reviewed release.
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+      - name: Store generated snake SVGs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: contribution-snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: generate
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    permissions:
+      contents: write
     steps:
-      - name: Generate from the publicly visible contribution calendar
-        run: |
-          set -euo pipefail
-          git clone --depth 1 --single-branch --branch main https://github.com/Ahmed-Analyst25/Ahmed-Analyst25.git source
-          git clone --depth 1 --single-branch --branch output https://github.com/Ahmed-Analyst25/Ahmed-Analyst25.git generated
-          python3 source/generate_arcade.py --output generated/contribution-arcade.svg
-      - name: Publish only the arcade image
+      - name: Retrieve generated snake SVGs
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: contribution-snake
+          path: dist
+      - name: Update only the snake artwork on the output branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          test -s dist/snake.svg
+          test -s dist/snake-dark.svg
+          git clone --depth 1 --single-branch --branch output https://github.com/Ahmed-Analyst25/Ahmed-Analyst25.git generated
+          cp dist/snake.svg dist/snake-dark.svg generated/
           cd generated
-          git add -- contribution-arcade.svg
+          git add -- snake.svg snake-dark.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution arcade'
+          git commit -m 'Refresh classic contribution snake'
           git -c credential.helper='!gh auth git-credential' push origin HEAD:output
