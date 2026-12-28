@@ -101,16 +101,22 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 ## Connect
 
-Open to junior Data Analyst and Business Intelligence roles, freelance analytics collaborations and conversations about data.
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
+### Let’s connect and collaborate.
 
-<details>
-<summary>More contact channels</summary>
+Open to **junior Data Analyst & BI roles**, freelance analytics projects and professional conversations.
 
-[WhatsApp](https://wa.me/+201130571579) · [Instagram](https://instagram.com/ahmedsaleh.datalab) · [Facebook](https://facebook.com/a7medsaleh2000)
+</div>
 
-</details>
+<table width="100%">
+<tr>
+<td align="center" width="25%"><a href="https://linkedin.com/in/ahmed-saleh-205529397"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a><br/><sub>Professional networking</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><a href="https://wa.me/+201130571579"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=102B1D" alt="WhatsApp"/></a><br/><sub>Project inquiries</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><a href="https://instagram.com/ahmedsaleh.datalab"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a><br/><sub>Social profile</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><a href="https://facebook.com/a7medsaleh2000"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook"/></a><br/><sub>Social profile</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+</tr>
+</table>
 
 ---
 
