@@ -9,7 +9,7 @@ Based in Egypt · Open to junior Data Analyst and BI roles
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20Projects-34796A?style=for-the-badge)](https://github.com/Ahmed-Analyst25?tab=repositories)
 
-[Featured project](#featured-project) · [Project collection](#project-collection) · [Toolkit](#analytics-toolkit) · [Arcade](#contribution-arcade) · [Connect](#connect)
+[Featured project](#featured-project) · [Project collection](#project-collection) · [Toolkit](#analytics-toolkit) · [Snake](#contribution-snake) · [Connect](#connect)
 
 </div>
 
@@ -104,26 +104,9 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 </details>
 
-## Contribution arcade
+## Contribution snake
 
-**Data Quest · Contribution Odyssey**
-
-<img src="https://raw.githubusercontent.com/Ahmed-Analyst25/Ahmed-Analyst25/output/contribution-arcade.svg?v=data-quest" alt="Data Quest: an animated starship collecting monthly GitHub contribution crystals, with actual contribution XP, active days, best day and game level." width="100%" />
-
-My GitHub activity becomes a space adventure. The starship replays the rolling public contribution calendar, collecting crystals at active monthly checkpoints.
-
-- **1 contribution = 1 XP.** Each monthly checkpoint shows the verified contribution count.
-- **Every 50 XP = a game level.** Levels reflect contributions, not skill proficiency.
-- **Daily refresh:** the existing GitHub Actions workflow rebuilds the replay from my public calendar.
-
-*This is an animated progress visualization, not an interactive game inside GitHub.*
-
-<details>
-<summary>Classic contribution snake</summary>
-
-<img src="https://raw.githubusercontent.com/Ahmed-Analyst25/Ahmed-Analyst25/output/snake-dark.svg" alt="Classic GitHub contribution snake animation" width="100%" />
-
-</details>
+<img src="https://raw.githubusercontent.com/Ahmed-Analyst25/Ahmed-Analyst25/output/snake-dark.svg" alt="Animated snake eating squares from my GitHub contribution calendar" width="100%" />
 
 ## Connect
 
