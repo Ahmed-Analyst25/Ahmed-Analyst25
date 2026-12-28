@@ -79,6 +79,115 @@ jobs:
                   path=Path("dist")/name
                   path.write_text(enhance(path.read_text(encoding="utf-8"),theme),encoding="utf-8")
           PYTHON
+      - name: Add calendar month and weekday labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          from datetime import date, timedelta
+          from calendar import month_abbr
+          import json
+          import os
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          
+          def github_weeks():
+              query = """
+                query($login:String!) {
+                  user(login:$login) {
+                    contributionsCollection {
+                      contributionCalendar { weeks { contributionDays { date weekday } } }
+                    }
+                  }
+                }
+              """
+              request=urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps({"query":query,"variables":{"login":os.environ["GITHUB_REPOSITORY_OWNER"]}}).encode(),
+                  headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],
+                           "Content-Type":"application/json","User-Agent":"Contribution-Snake-Calendar"},
+                  method="POST")
+              with urllib.request.urlopen(request,timeout=30) as response:
+                  result=json.load(response)
+              if result.get("errors"):
+                  raise ValueError("Could not retrieve contribution calendar dates")
+              return result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          
+          def calendar_positions(weeks, svg):
+              root=ET.fromstring(svg)
+              box=tuple(float(x) for x in root.attrib["viewBox"].split())
+              if box[0:2] != (-16.,-32.):
+                  raise ValueError("Unexpected classic snake grid geometry")
+              # Platane maps each GraphQL week to x and weekday (Sunday=0) to y;
+              # 16px grid spacing, 12px squares centered with a 2px offset.
+              days=[]
+              for x,week in enumerate(weeks):
+                  for d in week["contributionDays"]:
+                      day=date.fromisoformat(d["date"])
+                      y=int(d["weekday"])
+                      if y!=(day.weekday()+1)%7:
+                          raise ValueError("Calendar weekday mismatch")
+                      days.append((day,x,y))
+              days.sort()
+              observed={(round((float(e.attrib["x"])-2)/16),round((float(e.attrib["y"])-2)/16))
+                        for e in root if e.tag.endswith("rect") and e.get("class","").split()[:1]==["c"]}
+              expected={(x,y) for _,x,y in days}
+              if not 350 <= len(days) <= 371 or len(expected)!=len(days) or expected!=observed:
+                  raise ValueError("Calendar dates do not match generated snake cells; retaining published artwork")
+              if (days[-1][0]-days[0][0]).days+1!=len(days):
+                  raise ValueError("Non-contiguous contribution dates")
+              months=[]
+              previous=None
+              for day,x,_ in days:
+                  m=(day.year,day.month)
+                  if m!=previous:
+                      months.append((m,x))
+                      previous=m
+              # Suppress a tiny partial first month when its label would overlap January.
+              if len(months)>1 and months[1][1]-months[0][1]<2:
+                  months.pop(0)
+              month_labels=[]
+              for (_,m),x in months:
+                  center=min(box[0]+box[2]-18, max(8, x*16+8))
+                  if month_labels and center-month_labels[-1][0]<30:
+                      continue
+                  month_labels.append((center,month_abbr[m]))
+              day_labels=[(8+16*y+4,name) for y,name in enumerate(("Sun","Mon","Tue","Wed","Thu","Fri","Sat"))]
+              return box,month_labels,day_labels
+          
+          def annotate(svg,weeks,theme):
+              box,months,days=calendar_positions(weeks,svg)
+              x,y,w,h=box
+              # Add dedicated space outside the route so the original animation never intersects labels.
+              newx,newy=-63,-44
+              neww=w+x-newx;newh=h+y-newy
+              newbox=f"{newx} {newy} {neww:g} {newh:g}"
+              svg,n=re.subn(r'viewBox="[^"]+"',f'viewBox="{newbox}"',svg,count=1)
+              if n!=1: raise ValueError("Missing viewBox")
+              svg,n=re.subn(r'(<svg[^>]*?\bwidth=")[^"]+',lambda m:m[1]+f"{neww:g}",svg,count=1)
+              if n!=1: raise ValueError("Missing SVG width")
+              svg,n=re.subn(r'(<svg[^>]*?\bheight=")[^"]+',lambda m:m[1]+f"{newh:g}",svg,count=1)
+              if n!=1: raise ValueError("Missing SVG height")
+              color="#A8C3CC" if theme=="dark" else "#46645D"
+              labels=[f'<g id="calendar-labels" fill="{color}" font-family="Arial,sans-serif" font-size="12" font-weight="500">']
+              for mx,name in months:
+                  labels.append(f'<text x="{mx:g}" y="-24" text-anchor="middle">{name}</text>')
+              for dy,name in days:
+                  labels.append(f'<text x="-24" y="{dy:g}" text-anchor="end">{name}</text>')
+              labels.append("</g>")
+              svg=svg.replace("</svg>","".join(labels)+"</svg>",1)
+              ET.fromstring(svg)
+              return svg
+          
+          if __name__=="__main__":
+              weeks=github_weeks()
+              paths=[(Path("dist/snake.svg"),"light"),(Path("dist/snake-dark.svg"),"dark")]
+              # Validate and annotate both themes before writing either file.
+              images=[(path,annotate(path.read_text(encoding="utf-8"),weeks,theme)) for path,theme in paths]
+              for path,svg in images:path.write_text(svg,encoding="utf-8")
+          PYTHON
       - name: Store generated snake SVGs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
