@@ -26,6 +26,59 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
+      - name: Style the classic snake (palette and head only)
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          
+          # The original Platane route and its contribution-level animations are preserved.
+          # Palette and head/body/tail cosmetics only.
+          THEMES = {
+              "dark": {
+                  "cb":"#36515A55","cs":"#68F6D8","ce":"#19242F","c0":"#19242F",
+                  "c1":"#28585A","c2":"#238E83","c3":"#51D0A6","c4":"#D2F58C",
+                  "head":"#A5FFE8","eye":"#173741","edge":"#C9FFF1",
+                  "body":"#60EFD2","tail2":"#22BAAB","tail3":"#18847E","glow":"#5DF5CE",
+              },
+              "light": {
+                  "cb":"#BED0C955","cs":"#208D76","ce":"#E7EFEC","c0":"#E7EFEC",
+                  "c1":"#C1E2D4","c2":"#7ECBB5","c3":"#39A785","c4":"#11755A",
+                  "head":"#147D68","eye":"#F2FFF9","edge":"#095744",
+                  "body":"#208D76","tail2":"#37AE96","tail3":"#64C9B1","glow":"#5DBFA8",
+              },
+          }
+          def enhance(svg, theme):
+              c = THEMES[theme]
+              if ".s.s0{" not in svg or "</style>" not in svg:
+                  raise ValueError("Unexpected snake SVG; refusing to replace artwork")
+              for key in ("cb","cs","ce","c0","c1","c2","c3","c4"):
+                  svg, n = re.subn(r"(--"+key+r":)[^;}]+",lambda m:m[1]+c[key],svg,count=1)
+                  if n != 1:
+                      raise ValueError(f"Missing palette variable {key}")
+              cosmetics = (
+                  f".s.s0{{fill:url(#snake-head);stroke:{c['edge']};stroke-width:.55px;"
+                  f"filter:drop-shadow(0 0 1.7px {c['glow']})}}"
+                  f".s.s1{{fill:{c['body']}}}.s.s2{{fill:{c['tail2']}}}.s.s3{{fill:{c['tail3']}}}"
+              )
+              defs = (
+                  '<defs><pattern id="snake-head" patternUnits="objectBoundingBox" width="1" height="1" '
+                  'viewBox="0 0 14 14" preserveAspectRatio="none">'
+                  f'<rect width="14" height="14" fill="{c["head"]}"/>'
+                  f'<ellipse cx="4.4" cy="5.2" rx="1.35" ry="1.65" fill="{c["eye"]}"/>'
+                  f'<ellipse cx="9.6" cy="5.2" rx="1.35" ry="1.65" fill="{c["eye"]}"/>'
+                  '</pattern></defs>'
+              )
+              svg=svg.replace("</style>",cosmetics+"</style>"+defs,1)
+              ET.fromstring(svg)
+              return svg
+          
+          if __name__ == "__main__":
+              for name, theme in [("snake.svg","light"),("snake-dark.svg","dark")]:
+                  path=Path("dist")/name
+                  path.write_text(enhance(path.read_text(encoding="utf-8"),theme),encoding="utf-8")
+          PYTHON
       - name: Store generated snake SVGs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
