@@ -106,9 +106,17 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 ## Contribution arcade
 
-<img src="https://raw.githubusercontent.com/Ahmed-Analyst25/Ahmed-Analyst25/output/contribution-arcade.svg" alt="Animated Contribution Arcade showing public-profile contributions, active days, and best day" width="100%" />
+**Data Quest · Contribution Odyssey**
 
-*An arcade-style replay of my real GitHub contribution calendar. The explorer collects active days; brighter tiles represent more contributions. Refreshed daily when the workflow runs.*
+<img src="https://raw.githubusercontent.com/Ahmed-Analyst25/Ahmed-Analyst25/output/contribution-arcade.svg?v=data-quest" alt="Data Quest: an animated starship collecting monthly GitHub contribution crystals, with actual contribution XP, active days, best day and game level." width="100%" />
+
+My GitHub activity becomes a space adventure. The starship replays the rolling public contribution calendar, collecting crystals at active monthly checkpoints.
+
+- **1 contribution = 1 XP.** Each monthly checkpoint shows the verified contribution count.
+- **Every 50 XP = a game level.** Levels reflect contributions, not skill proficiency.
+- **Daily refresh:** the existing GitHub Actions workflow rebuilds the replay from my public calendar.
+
+*This is an animated progress visualization, not an interactive game inside GitHub.*
 
 <details>
 <summary>Classic contribution snake</summary>
