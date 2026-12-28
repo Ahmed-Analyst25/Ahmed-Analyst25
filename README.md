@@ -1,49 +1,109 @@
 <div align="center">
 
-<img src="profile-banner.png" alt="Ahmed Saleh — Data Analyst | Turning complex data into clear business decisions" width="100%" />
+<img src="profile-identity.gif" width="100%" alt="Ahmed Saleh · Data Analyst and Business Intelligence · from complex data to clear business decisions. Animated conceptual data workflow."/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
-[![Open to work](https://img.shields.io/badge/Open%20to-Junior%20Data%20%26%20BI%20Roles-147D70?style=for-the-badge)](https://linkedin.com/in/ahmed-saleh-205529397)
+**Data Analyst | Business Intelligence | SQL · Python · Power BI**
 
-[**Portfolio**](#selected-projects) · [**Toolkit**](#analytics-toolkit) · [**Arcade**](#contribution-arcade) · [**Connect**](#connect)
+Based in Egypt · Open to junior Data Analyst and BI roles
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20Projects-34796A?style=for-the-badge)](https://github.com/Ahmed-Analyst25?tab=repositories)
+
+[Featured project](#featured-project) · [Project collection](#project-collection) · [Toolkit](#analytics-toolkit) · [Arcade](#contribution-arcade) · [Connect](#connect)
 
 </div>
 
-## Selected projects
+---
+
+## About me
+
+Computer and Information Sciences graduate with hands-on training through DEPI and a portfolio of projects in sales, retail, supply-chain analytics and data warehousing. I enjoy making complex data understandable, validating the numbers behind a report, and connecting business questions to practical analytical decisions.
+
+**Currently exploring:** supply-chain analytics, real estate data, and advanced business intelligence.
+
+## Featured project
+
+<a href="https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis"><img src="portfolio-05-supply.png" width="100%" alt="Flagship: Smart Supply Chain Analysis; 96.13% unit fill rate and 360,276 unpicked units in the Wide World Importers sample dataset."/></a>
+
+**Smart Supply Chain Analysis** is an end-to-end case study: SQL Server profiling and warehouse layers, independent Python EDA, and Power BI reports. Using the Wide World Importers sample dataset, the analysis identifies nine products that account for all 360,276 unpicked units and distinguishes volume priorities from unfilled order value.
+
+[**Explore the complete case study ↗**](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis#readme) &nbsp; · &nbsp; [Python notebooks](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA/notebooks)
+
+## Project collection
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ahmed-Analyst25/sql-data-warehouse-project"><img src="sql-warehouse-card.png" alt="SQL Data Warehouse — Bronze, Silver and Gold layers" width="100%"/></a>
-<p><b>End-to-end warehouse learning project</b></p>
-<p>CRM & ERP integration, T-SQL ETL, dimensional views, star schema and data validation.</p>
-<a href="https://github.com/Ahmed-Analyst25/sql-data-warehouse-project">Explore repository ↗</a>
+<a href="https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard"><img src="portfolio-carto.png" alt="01 Carto E-Commerce Dashboard" width="100%"/></a>
+<p><b>01 · E-Commerce Dashboard</b><br/>MySQL relational modeling, 15 analytical SQL tasks and Power BI reporting on orders, products and customers.</p>
+<a href="https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard#readme"><b>Explore case study ↗</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Ahmed-Analyst25/codeforces"><img src="python-practice-card.png" alt="Codeforces — Python programming practice" width="100%"/></a>
-<p><b>Python problem-solving collection</b></p>
-<p>39 solution files as of December 2026: conditionals, loops, mathematics and decomposition.</p>
-<a href="https://github.com/Ahmed-Analyst25/codeforces">Explore repository ↗</a>
+<a href="https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales"><img src="portfolio-coffee.png" alt="02 Walmart Coffee Sales" width="100%"/></a>
+<p><b>02 · Walmart Coffee Sales</b><br/>SQL warehouse and four-page Power BI analysis of coffee sales, product mix, payment and timing.</p>
+<a href="https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales#readme"><b>Explore case study ↗</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics"><img src="portfolio-affart.png" alt="03 Affart Sales Analytics" width="100%"/></a>
+<p><b>03 · Affart Sales Analytics</b><br/>Excel and Power BI case study of category, region, customer segment and weighted profitability.</p>
+<a href="https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics#readme"><b>Explore case study ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ahmed-Analyst25/04-Al-Hana-Project"><img src="portfolio-hana.png" alt="04 Al Hana Market Analytics" width="100%"/></a>
+<p><b>04 · Al Hana Market Analytics</b><br/>Training-data case study examining retail sales, promotion profitability and product priorities, with Arabic reporting.</p>
+<a href="https://github.com/Ahmed-Analyst25/04-Al-Hana-Project#readme"><b>Explore case study ↗</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Ahmed-Analyst25/sql-data-warehouse-project"><img src="portfolio-warehouse.png" alt="SQL Data Warehouse project" width="100%"/></a>
+<p><b>SQL Data Warehouse</b><br/>Bronze, Silver and Gold learning project: CRM and ERP integration, T-SQL ETL, dimensional views and validation.</p>
+<a href="https://github.com/Ahmed-Analyst25/sql-data-warehouse-project#readme"><b>Explore repository ↗</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ahmed-Analyst25/codeforces"><img src="portfolio-python.png" alt="Codeforces Python practice" width="100%"/></a>
+<p><b>Codeforces Python Practice</b><br/>39 solution files as of December 2026, covering conditionals, loops, mathematics and problem decomposition.</p>
+<a href="https://github.com/Ahmed-Analyst25/codeforces#readme"><b>Explore repository ↗</b></a>
 </td>
 </tr>
 </table>
 
+<p align="center"><a href="https://github.com/Ahmed-Analyst25?tab=repositories"><b>Browse all repositories →</b></a></p>
+
 ## Analytics toolkit
 
-| **01 / Business Intelligence** | **02 / SQL & Data Modeling** | **03 / Data Analysis** |
+| Business intelligence | Database & warehouse | Analysis & validation |
 | :--- | :--- | :--- |
-| Power BI · DAX · Power Query | SQL Server · T-SQL · ETL | Python · Pandas · Excel |
-| KPI design · Interactive reports | Star schema · Data validation | Data cleaning · EDA |
+| Power BI · DAX · Power Query | SQL Server · T-SQL · MySQL | Python · Pandas · Excel |
+| KPI design · report development | ETL · dimensional modeling | Data profiling · EDA |
+| Interactive visual reporting | Bronze / Silver / Gold | Reconciliation · data quality |
 
 <div align="center">
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=171717)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
+
+### How I approach analysis
+
+```mermaid
+flowchart LR
+    A["Business question"] --> B["Profile & validate"]
+    B --> C["Clean & model"]
+    C --> D["Analyze & visualize"]
+    D --> E["Explain decisions"]
+    style A fill:#182420,stroke:#34796A,color:#fff
+    style B fill:#285D47,stroke:#93BB99,color:#fff
+    style C fill:#285D47,stroke:#93BB99,color:#fff
+    style D fill:#285D47,stroke:#93BB99,color:#fff
+    style E fill:#182420,stroke:#DAF689,color:#fff
+```
 
 ## Contribution arcade
 
@@ -58,32 +118,11 @@
 
 </details>
 
-## About me
-
-Computer and Information Sciences graduate with hands-on data analytics training through DEPI and portfolio projects in sales reporting, analytics and data warehousing. I enjoy turning messy datasets into useful, clearly explained answers.
-
-**Currently exploring:** retail and supply-chain analytics, real estate data and advanced business intelligence.
-
-## My analytical workflow
-
-```mermaid
-flowchart LR
-    A["Business question"] --> B["Prepare & validate"]
-    B --> C["Explore & model"]
-    C --> D["Visualize KPIs"]
-    D --> E["Explain insights"]
-    style A fill:#143B39,stroke:#68DFB8,color:#fff
-    style B fill:#142C42,stroke:#78A8C8,color:#fff
-    style C fill:#142C42,stroke:#78A8C8,color:#fff
-    style D fill:#142C42,stroke:#78A8C8,color:#fff
-    style E fill:#143B39,stroke:#68DFB8,color:#fff
-```
-
 ## Connect
 
 Open to junior Data Analyst and Business Intelligence roles, freelance analytics collaborations and conversations about data.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
 
 <details>
 <summary>More contact channels</summary>
@@ -96,6 +135,8 @@ Open to junior Data Analyst and Business Intelligence roles, freelance analytics
 
 <div align="center">
 
-**Keep learning. Keep building. Keep analyzing.** · [Explore all repositories](https://github.com/Ahmed-Analyst25?tab=repositories)
+**Ahmed Saleh** · Data Analytics Portfolio
+
+[Explore all repositories](https://github.com/Ahmed-Analyst25?tab=repositories)
 
 </div>
