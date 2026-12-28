@@ -9,7 +9,7 @@ Based in Egypt · Open to junior Data Analyst and BI roles
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20Projects-34796A?style=for-the-badge)](https://github.com/Ahmed-Analyst25?tab=repositories)
 
-[Featured project](#featured-project) · [Project collection](#project-collection) · [Workbench](#analytics-workbench) · [Snake](#contribution-snake) · [Connect](#connect)
+[Featured project](#featured-project) · [Project collection](#project-collection) · [Toolkit](#analytics-toolkit) · [Snake](#contribution-snake) · [Connect](#connect)
 
 </div>
 
@@ -72,20 +72,28 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 <p align="center"><a href="https://github.com/Ahmed-Analyst25?tab=repositories"><b>Browse all repositories →</b></a></p>
 
-## Analytics workbench
+## Analytics toolkit
 
-<img src="analytics-toolkit.gif" width="100%" alt="Animated illustrative analytics workbench: SQL Server and MySQL query editor, Python and Pandas data validation, Power Query and DAX dimensional model, Power BI reporting. Git, GitHub, Jupyter and documentation support reproducibility."/>
-
-A look at how I work, from querying source data to building reliable, decision-ready reports.
-
-| Workspace | My tools & techniques | See them in action |
-| :--- | :--- | :--- |
-| **01 / Query** | SQL Server, MySQL · joins, aggregation, ETL | [E-Commerce Dashboard](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard#readme) |
-| **02 / Validate** | Python, Pandas, Excel, Power Query · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
-| **03 / Model** | Dimensional modeling, DAX · facts, dimensions, Bronze/Silver/Gold | [SQL Data Warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project#readme) |
-| **04 / Visualize** | Power BI, DAX · interactive reports, KPI design, business storytelling | [Coffee Sales Analytics](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales#readme) |
-
-**Reproducibility:** Git · GitHub · Jupyter · documented assumptions and checks.
+<table>
+<tr>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/><br/><sub>T-SQL · ETL</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/><br/><sub>Relational queries</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/><br/><sub>Data preparation</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/><br/><sub>Analysis &amp; automation</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/><br/><sub>Cleaning &amp; EDA</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query"/><br/><sub>Transformation</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=171717" alt="Power BI"/><br/><sub>BI dashboards</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/DAX-B98613?style=flat-square" alt="DAX"/><br/><sub>Measures &amp; KPIs</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"/><br/><sub>Notebooks</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Git%20%2F%20GitHub-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Git / GitHub"/><br/><sub>Version control</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/ETL-34796A?style=flat-square" alt="ETL"/><br/><sub>Data pipelines</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Data%20Modeling-34796A?style=flat-square" alt="Data Modeling"/><br/><sub>Facts &amp; dimensions</sub></td>
+</tr>
+</table>
 
 ## Contribution snake
 
