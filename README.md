@@ -74,45 +74,35 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 ## Analytics toolkit
 
-<img src="analytics-toolkit.gif" alt="Animated capability map: SQL Server, T-SQL and MySQL for queries; Excel and Power Query for preparing data; Python, Pandas and Jupyter for exploratory analysis; layered warehousing and dimensional modeling; Power BI and DAX for reporting; Git and GitHub for documenting reproducible projects." width="100%"/>
+<img src="analytics-toolkit.gif" width="100%" alt="Connected analytics stack: SQL Server, MySQL and Excel for data retrieval; Python, Pandas and Power Query for transformation; Power BI, DAX and KPI reporting for decision support. Underpinned by data quality, ETL, dimensional modeling, Git, GitHub and Jupyter."/>
 
-### Skills in action
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=171717" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+**SQL & warehousing** → [SQL Data Warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project) &nbsp; · &nbsp; **Python & validation** → [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) &nbsp; · &nbsp; **BI & reporting** → [Coffee Sales](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales)
+
+<details>
+<summary><b>Skills in action · methodology and project evidence</b></summary>
 
 | Capability | Tools and techniques | Portfolio evidence |
 | :--- | :--- | :--- |
-| **Query & integrate** | SQL Server, T-SQL, MySQL · JOINs, aggregation, ETL | [E-Commerce](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard) · [SQL warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project) |
-| **Prepare & validate** | Excel, Power Query, Python, Pandas · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
-| **Model & measure** | Bronze/Silver/Gold, fact/dimension grain, dimensional modeling, DAX | [Smart Supply Chain](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis) |
-| **Visualize & explain** | Power BI, KPI design, interactive reporting | [Walmart Coffee](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales) · [Affart](https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics) |
-| **Document & reproduce** | Git, GitHub, Jupyter, Markdown | [Portfolio repositories](https://github.com/Ahmed-Analyst25?tab=repositories) |
+| Query & integrate | T-SQL, MySQL · joins, aggregation, ETL | [E-Commerce](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard) |
+| Prepare & validate | Excel, Power Query, Python, Pandas · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
+| Model & measure | Bronze/Silver/Gold, fact/dimension grain, DAX | [Smart Supply Chain](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis) |
+| Visualize & explain | Power BI, KPI design, interactive reporting | [Affart](https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics) |
+| Document & reproduce | Git, GitHub, Jupyter, Markdown | [Portfolio repositories](https://github.com/Ahmed-Analyst25?tab=repositories) |
 
-<div align="center">
+**Analytical approach:** Define the business question → profile and validate → clean and model → analyze and visualize → communicate decisions.
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=171717)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
-
-### How I approach analysis
-
-```mermaid
-flowchart LR
-    A["Business question"] --> B["Profile & validate"]
-    B --> C["Clean & model"]
-    C --> D["Analyze & visualize"]
-    D --> E["Explain decisions"]
-    style A fill:#182420,stroke:#34796A,color:#fff
-    style B fill:#285D47,stroke:#93BB99,color:#fff
-    style C fill:#285D47,stroke:#93BB99,color:#fff
-    style D fill:#285D47,stroke:#93BB99,color:#fff
-    style E fill:#182420,stroke:#DAF689,color:#fff
-```
+</details>
 
 ## Contribution arcade
 
