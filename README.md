@@ -9,7 +9,7 @@ Based in Egypt · Open to junior Data Analyst and BI roles
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20Projects-34796A?style=for-the-badge)](https://github.com/Ahmed-Analyst25?tab=repositories)
 
-[Featured project](#featured-project) · [Project collection](#project-collection) · [Toolkit](#analytics-toolkit) · [Snake](#contribution-snake) · [Connect](#connect)
+[Featured project](#featured-project) · [Project collection](#project-collection) · [Workbench](#analytics-workbench) · [Snake](#contribution-snake) · [Connect](#connect)
 
 </div>
 
@@ -72,37 +72,20 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 <p align="center"><a href="https://github.com/Ahmed-Analyst25?tab=repositories"><b>Browse all repositories →</b></a></p>
 
-## Analytics toolkit
+## Analytics workbench
 
-<img src="analytics-toolkit.gif" width="100%" alt="Connected analytics stack: SQL Server, MySQL and Excel for data retrieval; Python, Pandas and Power Query for transformation; Power BI, DAX and KPI reporting for decision support. Underpinned by data quality, ETL, dimensional modeling, Git, GitHub and Jupyter."/>
+<img src="analytics-toolkit.gif" width="100%" alt="Animated illustrative analytics workbench: SQL Server and MySQL query editor, Python and Pandas data validation, Power Query and DAX dimensional model, Power BI reporting. Git, GitHub, Jupyter and documentation support reproducibility."/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=171717" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-</p>
+A look at how I work, from querying source data to building reliable, decision-ready reports.
 
-**SQL & warehousing** → [SQL Data Warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project) &nbsp; · &nbsp; **Python & validation** → [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) &nbsp; · &nbsp; **BI & reporting** → [Coffee Sales](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales)
-
-<details>
-<summary><b>Skills in action · methodology and project evidence</b></summary>
-
-| Capability | Tools and techniques | Portfolio evidence |
+| Workspace | My tools & techniques | See them in action |
 | :--- | :--- | :--- |
-| Query & integrate | T-SQL, MySQL · joins, aggregation, ETL | [E-Commerce](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard) |
-| Prepare & validate | Excel, Power Query, Python, Pandas · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
-| Model & measure | Bronze/Silver/Gold, fact/dimension grain, DAX | [Smart Supply Chain](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis) |
-| Visualize & explain | Power BI, KPI design, interactive reporting | [Affart](https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics) |
-| Document & reproduce | Git, GitHub, Jupyter, Markdown | [Portfolio repositories](https://github.com/Ahmed-Analyst25?tab=repositories) |
+| **01 / Query** | SQL Server, MySQL · joins, aggregation, ETL | [E-Commerce Dashboard](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard#readme) |
+| **02 / Validate** | Python, Pandas, Excel, Power Query · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
+| **03 / Model** | Dimensional modeling, DAX · facts, dimensions, Bronze/Silver/Gold | [SQL Data Warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project#readme) |
+| **04 / Visualize** | Power BI, DAX · interactive reports, KPI design, business storytelling | [Coffee Sales Analytics](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales#readme) |
 
-**Analytical approach:** Define the business question → profile and validate → clean and model → analyze and visualize → communicate decisions.
-
-</details>
+**Reproducibility:** Git · GitHub · Jupyter · documented assumptions and checks.
 
 ## Contribution snake
 
