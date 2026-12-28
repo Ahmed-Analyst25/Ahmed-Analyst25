@@ -74,24 +74,24 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 ## Analytics toolkit
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/><br/><sub>T-SQL · ETL</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/><br/><sub>Relational queries</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/><br/><sub>Data preparation</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/><br/><sub>Analysis &amp; automation</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server"/><br/><sub>T-SQL · ETL</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/><br/><sub>Relational queries</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/><br/><sub>Data preparation</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/><br/><sub>Analysis &amp; automation</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
 </tr>
 <tr>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/><br/><sub>Cleaning &amp; EDA</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query"/><br/><sub>Transformation</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=171717" alt="Power BI"/><br/><sub>BI dashboards</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/DAX-B98613?style=flat-square" alt="DAX"/><br/><sub>Measures &amp; KPIs</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/><br/><sub>Cleaning &amp; EDA</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query"/><br/><sub>Transformation</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=171717" alt="Power BI"/><br/><sub>BI dashboards</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/DAX-B98613?style=flat-square" alt="DAX"/><br/><sub>Measures &amp; KPIs</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
 </tr>
 <tr>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"/><br/><sub>Notebooks</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Git%20%2F%20GitHub-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Git / GitHub"/><br/><sub>Version control</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/ETL-34796A?style=flat-square" alt="ETL"/><br/><sub>Data pipelines</sub></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Data%20Modeling-34796A?style=flat-square" alt="Data Modeling"/><br/><sub>Facts &amp; dimensions</sub></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"/><br/><sub>Notebooks</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Git%20%2F%20GitHub-334155?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Git / GitHub"/><br/><sub>Version control</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/ETL-34796A?style=flat-square" alt="ETL"/><br/><sub>Data pipelines</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
+<td align="center" width="25%"><img src="https://img.shields.io/badge/Data%20Modeling-34796A?style=flat-square" alt="Data Modeling"/><br/><sub>Facts &amp; dimensions</sub><br/><img src="toolkit-width.png" width="100%" height="1" alt=""/></td>
 </tr>
 </table>
 
