@@ -74,19 +74,28 @@ Computer and Information Sciences graduate with hands-on training through DEPI a
 
 ## Analytics toolkit
 
-| Business intelligence | Database & warehouse | Analysis & validation |
+<img src="analytics-toolkit.gif" alt="Animated capability map: SQL Server, T-SQL and MySQL for queries; Excel and Power Query for preparing data; Python, Pandas and Jupyter for exploratory analysis; layered warehousing and dimensional modeling; Power BI and DAX for reporting; Git and GitHub for documenting reproducible projects." width="100%"/>
+
+### Skills in action
+
+| Capability | Tools and techniques | Portfolio evidence |
 | :--- | :--- | :--- |
-| Power BI · DAX · Power Query | SQL Server · T-SQL · MySQL | Python · Pandas · Excel |
-| KPI design · report development | ETL · dimensional modeling | Data profiling · EDA |
-| Interactive visual reporting | Bronze / Silver / Gold | Reconciliation · data quality |
+| **Query & integrate** | SQL Server, T-SQL, MySQL · JOINs, aggregation, ETL | [E-Commerce](https://github.com/Ahmed-Analyst25/01-Ecommerce_Dashboard) · [SQL warehouse](https://github.com/Ahmed-Analyst25/sql-data-warehouse-project) |
+| **Prepare & validate** | Excel, Power Query, Python, Pandas · profiling, cleaning, reconciliation | [Supply Chain EDA](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis/tree/main/EDA) |
+| **Model & measure** | Bronze/Silver/Gold, fact/dimension grain, dimensional modeling, DAX | [Smart Supply Chain](https://github.com/Ahmed-Analyst25/05-Smart-Supply-Chain-Analysis) |
+| **Visualize & explain** | Power BI, KPI design, interactive reporting | [Walmart Coffee](https://github.com/Ahmed-Analyst25/02-Walmart-Coffee-Sales) · [Affart](https://github.com/Ahmed-Analyst25/03-Affart-Sales-Analytics) |
+| **Document & reproduce** | Git, GitHub, Jupyter, Markdown | [Portfolio repositories](https://github.com/Ahmed-Analyst25?tab=repositories) |
 
 <div align="center">
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=171717)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
