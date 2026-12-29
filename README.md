@@ -2,9 +2,9 @@
 
 <img src="profile-identity.gif" width="100%" alt="Ahmed Saleh · Data Analyst and Business Intelligence · from complex data to clear business decisions. Animated conceptual data workflow."/>
 
-**Data Analyst | Business Intelligence | SQL · Python · Power BI**
+**Data Analyst & Business Intelligence**
 
-Based in Egypt · Open to junior Data Analyst and BI roles
+Egypt · Open to junior Data Analyst and BI opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Saleh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-205529397)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Selected%20Projects-34796A?style=for-the-badge)](https://github.com/Ahmed-Analyst25?tab=repositories)
