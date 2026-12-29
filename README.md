@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-hero-portfolio.gif" width="100%" alt="Ahmed Saleh · Data Analyst and Business Intelligence · from complex data to clear business decisions. Animated conceptual data workflow."/>
+<img src="profile-hero-monogram.gif" width="100%" alt="Ahmed Saleh · Data Analyst and Business Intelligence · from complex data to clear business decisions. Animated conceptual data workflow."/>
 
 **Data Analyst & Business Intelligence**
 
